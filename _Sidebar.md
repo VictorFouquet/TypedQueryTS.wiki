@@ -1,6 +1,17 @@
 ## Home
 - [Overview](https://github.com/VictorFouquet/TypedQueryTS/wiki#overview)
 - [Helpers](https://github.com/VictorFouquet/TypedQueryTS/wiki#helpers)
+
+## Operators
+- [Equality](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#equality-operator)
+- [Numerical](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#numerical-operators)
+- [Literal](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#literal-operators)
+- [Boolean](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#boolean-operators)
+- [List](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#list-operators)
+- [Logical](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#logical-operators)
+- [OrderBy](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#orderby-operators)
+- [InferOperator](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#infer-operator-util)
+
 ## Helpers
 - [Primitives](https://github.com/VictorFouquet/TypedQueryTS/wiki/Helper-types#primitive-helper-types)
 - [Structural Constraints](https://github.com/VictorFouquet/TypedQueryTS/wiki/Helper-types#structural-constraint-types)

@@ -1,8 +1,14 @@
 ## Home
 - [Overview](https://github.com/VictorFouquet/TypedQueryTS/wiki#overview)
+- [Conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki#conditions)
 - [Operations](https://github.com/VictorFouquet/TypedQueryTS/wiki#operations)
 - [Operators](https://github.com/VictorFouquet/TypedQueryTS/wiki#operators)
 - [Helpers](https://github.com/VictorFouquet/TypedQueryTS/wiki#helpers)
+
+## Conditions
+- [Scalar Conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Conditions#scalar-conditions)
+- [List Conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Conditions#list-conditions)
+- [Logical Conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Conditions#logical-conditions)
 
 ## Operations
 - [Numerical Operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations#numerical-operations)

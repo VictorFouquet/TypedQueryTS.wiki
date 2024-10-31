@@ -26,7 +26,7 @@ Ordering types are the building blocks for typing an `orderBy` clause that :
 - allow hierarchical ordering when provided with a list of ordering statements
 - forbids ordering by array fields
 
-More details in the [ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting) section.
+More details in the [sorting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting) section.
 
 ## Filtering
 

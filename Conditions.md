@@ -2,13 +2,13 @@ Condition types are the main building blocks for typing a `where` clause.
 
 `WhereCondition` type takes a generic argument from which it can extract the queryable fields.
 
-It allows to build sub-queries on nested entities and collections contained in the main object.
+It allows to build sub-conditions on nested entities and collections contained in the main object.
 
-Logical operations `or` and `not` can be implemented at the query's root level.
+Logical operations `or` and `not` can be implemented at the condition's root level.
 
-By default, the association of fields inside the query object is set to a logical `and`.
+By default, the association of fields inside the condition object is set to a logical `and`.
 
-The following example objects will be used to illustrate the different queries that can be built in the next sections :
+The following example objects will be used to illustrate the different conditions that can be built in the next sections :
 
 ```typescript
 interface User {
@@ -33,23 +33,23 @@ interface Todo {
 }
 ```
 
-## Scalar queries
+## Scalar conditions
 
-### Primitive queries
+### Primitive conditions
 
-- Scalar queries can be performed on any scalar field of the entity, either it is a primitive or a nested entity.
+- Scalar conditions can be performed on any scalar field of the entity, either it is a primitive or a nested entity.
 - A primitive scalar can be associated to the `OperationType` object corresponding to its value.
-- Alternatively, the scalar key can be directly associated to the value used for the query, representing an equality operation query.
+- Alternatively, the scalar key can be directly associated to the value used for the condition, representing an equality operation query.
 
 Examples:
 
 ```typescript
 let condition: WhereCondition<User>;
 
-condition = { // Simple query to get user by id
+condition = { // Simple condition to get user by id
     id: 5
 };
-// Composed query combining both direct equality and LiteralOperation
+// Composed condition combining both direct equality and LiteralOperation
 condition = {
     firstname: {
         startswith: "J", endswith: "n"
@@ -57,35 +57,35 @@ condition = {
     lastname: "Doe"
 };
 
-// Invalid as User interface doesnt contain an email field
+// Invalid as User interface doesn't contain an email field
 condition = {
     email: "abc@mail.com"
 }
 ```
 
-### Nested entity query
+### Nested entity condition
 
-- A nested entity scalar query must be a sub-query containing at least one of the nested entity fields
+- A nested entity scalar condition must be a sub-condition containing at least one of the nested entity fields
 
 Examples:
 
 ```typescript
 let condition: WhereCondition<User>;
 
-// Nested query getting users whose address' zipcode equals 123456
+// Nested condition getting users whose address' zipcode equals 123456
 condition = {
     address: {
         zipcode: 12345
     }
 };
-// Composed query on nested entity field
+// Composed condition on nested entity field
 condition = {
     address: {
         street: "Main Street",
         city: { contains: "city" }
     }
 };
-// Composed query combining primitive and nested entity query
+// Composed condition combining primitive and nested entity condition
 condition = {
     lastname: "Doe",
     address: {
@@ -94,25 +94,25 @@ condition = {
     }
 };
 
-// Invalid as nested Address interface doesnt contain a state field
+// Invalid as nested Address interface doesn't contain a state field
 condition = {
     address: { state: "State" }
 }
 ```
 
-## List queries
+## List conditions
 
-The `WhereCondition` makes use of the `ListOperator` type to handle queries on list fields.
+The `WhereCondition` makes use of the `ListOperator` type to handle conditions on list fields.
 
-Both entity and primitive elements are supported to create the list queries.
+Both entity and primitive elements are supported to create the list conditions.
 
-A list query inside a List field can contain only one list operator.
+A list condition inside a List field can contain only one list operator.
 
-**Note that all the following examples can be combined**, for instance, the `WhereCondition` type would support queries on an object containing lists of nested objects that contain nested arrays of primitives in their fields.
+**Note that all the following examples can be combined**, for instance, the `WhereCondition` type would support conditions on an object containing lists of nested objects that contain nested arrays of primitives in their fields.
 
-#### Primitive list query
+#### Primitive list condition
 
-- A primitive list query can be built with any of the `ListOperator` keys
+- A primitive list condition can be built with any of the `ListOperator` keys
 - The associated value must be an operation compatible with the value of the items in the list
 
 Examples:
@@ -142,9 +142,9 @@ condition = {
 };
 ```
 
-### Entity list query
+### Entity list condition
 
-- An entity list query can be built with any of the `ListOperator` keys
+- An entity list condition can be built with any of the `ListOperator` keys
 - The associated value must be an entity operation compatible with the entity elements keys
 
 Examples:
@@ -162,10 +162,10 @@ condition = {
 };
 ```
 
-#### Nested list query
+#### Nested list condition
 
-- A nested list query can be built with any of the `ListOperator` keys
-- A nested list query can only be built for fields that are nested arrays of primitives or objects
+- A nested list condition can be built with any of the `ListOperator` keys
+- A nested list condition can only be built for fields that are nested arrays of primitives or objects
 - The `ListOperator` must be nested to follow the structure of the nested arrays they target
 
 Examples:
@@ -183,15 +183,15 @@ condition = {
 };
 ```
 
-## Logical queries
+## Logical conditions
 
-The `WhereQuery` type makes use of `LogicalOperator` to offer flexibility when dealing with queries.
+The `WhereCondition` type makes use of `LogicalOperator` to offer flexibility when dealing with conditions.
 
 The default association in a combined condition is an implicit logical `and`.
 
-### Or queries
+### Or conditions
 
-- An or query for type T must be associated to a tupple containing two subqueries of type `WhereQuery<T>`
+- An or condition for type T must be associated to a tupple containing two sub-conditions of type `WhereCondition<T>`
 
 Examples:
 
@@ -215,9 +215,9 @@ condition = {
 };
 ```
 
-### Not queries
+### Not conditions
 
-- A not query for type T must be associated to a subquery of type `WhereQuery<T>`
+- A not condition for type T must be associated to a sub-query of type `WhereCondition<T>`
 
 Examples:
 
@@ -237,9 +237,9 @@ condition = {
 };
 ```
 
-### Combined logical queries
+### Combined logical conditions
 
-- Any logical combination can be used to build a query
+- Any logical combination can be used to build a condition
 
 Examples:
 

@@ -5,6 +5,10 @@
 - [Operators](https://github.com/VictorFouquet/TypedQueryTS/wiki#operators)
 - [Helpers](https://github.com/VictorFouquet/TypedQueryTS/wiki#helpers)
 
+## Ordering
+- [Ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Ordering#ordering)
+- [Hierarchical Ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Ordering#hierarchical-ordering)
+
 ## Conditions
 - [Scalar Conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Conditions#scalar-conditions)
 - [List Conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Conditions#list-conditions)

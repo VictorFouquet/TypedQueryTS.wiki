@@ -1,1 +1,13 @@
-Welcome to the TypedQueryTS wiki!
+## Overview
+
+**TypedQuery** is a TypeScript type library designed to help developers to abstract their queries.
+
+It is aimed at decoupling a core application from any query related external dependencies, including ORMs, providing a backbone for building queries in typed trees that can then be seamlessly translated to any target ORM or raw query language.
+
+## Helpers
+
+The library provides different shared helper types to ease the building of queries by not redefining the same constraints several times.
+
+They are subdivided as **primitive typing**, **structural constraining** and **data extracting** according to their respective purpose.
+
+More details in the [helper](https://github.com/VictorFouquet/TypedQueryTS/wiki/Helper-types) section of the documentation

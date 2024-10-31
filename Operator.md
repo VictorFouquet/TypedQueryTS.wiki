@@ -31,7 +31,7 @@ Used as a key-type association constraint in [list conditions](https://github.co
 
 ## Logical Operators
 
-Used as a key-type association constraint in [logical conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Conditions#logical-conditions)
+Used as a key-type association constraint in [ordering operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Conditions#logical-conditions)
 
 - `not | or`: Logical operators as `LogicalOperator`, can be used for a sub query object
 

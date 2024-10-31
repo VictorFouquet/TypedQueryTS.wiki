@@ -11,19 +11,21 @@ The following types are combined under the `Primitive` type :
 As `number` and `Date` support the same operations, they are combined under `Numeric` type.
 
 ```typescript
-// Valid assignments
+// Valid assignments ✅
 const num:  Primitive = 0;
 const date: Primitive = new Date();
 const str:  Primitive = "";
 const bool: Primitive = true;
 
+// Valid narrowed assignments ✅
 const narrowNum:  Numerical = 0;
 const narrowDate: Numerical = new Date();
 
-// Invalid assignments
+// Invalid assignments ❌
 const obj: Primitive = { };
 const arr: Primitive = [ ];
 
+// Invalid narrowed assignments ❌
 const narrowStr:  Numerical = "";
 const narrowBool: Numerical = true;
 ```
@@ -37,18 +39,18 @@ const narrowBool: Numerical = true;
 ```typescript
 let q: AtLeastOne<{ id: number, name: string }>;
 
-// Valid with exactly one key
+// Valid with exactly one key ✅
 q = {
   id: 0
 };
 
-// Valid with combination of keys
+// Valid with combination of keys ✅
 q = {
   id: 0,
   name: "john"
 };
 
-// Invalid empty object
+// Invalid empty object ❌
 q = { };
 ```
 

@@ -38,7 +38,7 @@ interface Todo {
 ### Primitive conditions
 
 - Scalar conditions can be performed on any scalar field of the entity, either it is a primitive or a nested entity.
-- A primitive scalar can be associated to the `OperationType` object corresponding to its value.
+- A primitive scalar can be associated to the primitive [operation](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations) type corresponding to its value.
 - Alternatively, the scalar key can be directly associated to the value used for the condition, representing an equality operation query.
 
 Examples:
@@ -65,7 +65,7 @@ condition = {
 
 ### Nested entity condition
 
-- A nested entity scalar condition must be a sub-condition containing at least one of the nested entity fields
+- A nested entity scalar condition must be a nested condition containing at least one of the nested entity fields
 
 Examples:
 
@@ -146,7 +146,7 @@ condition = {
 
 ### Entity list condition
 
-- An entity list condition can be built with any of the `ListOperator` keys
+- An entity list condition can be built with any of the [list operator](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#list-operators) keys
 - The associated value must be an entity operation compatible with the entity elements keys
 
 Examples:
@@ -166,7 +166,7 @@ condition = {
 
 #### Nested list condition
 
-- A nested list condition can be built with any of the `ListOperator` keys
+- A nested list condition can be built with any of the [list operator](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#list-operators) keys
 - A nested list condition can only be built for fields that are nested arrays of primitives or objects
 - The `ListOperator` must be nested to follow the structure of the nested arrays they target
 
@@ -187,7 +187,7 @@ condition = {
 
 ## Logical conditions
 
-The `WhereCondition` type makes use of `LogicalOperator` to offer flexibility when dealing with conditions.
+The `WhereCondition` type makes use of [logical operators](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#logical-operators) to offer flexibility when dealing with conditions.
 
 The default association in a combined condition is an implicit logical `and`.
 

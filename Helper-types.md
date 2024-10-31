@@ -96,8 +96,8 @@ const id:   EntityScalarKeys = "id";
 const name: EntityScalarKeys = "name";
 
 // Invalid for assigning array associated fields ❌
-const grades:    EntityScalarKeys = "grades";
-const nicknames: EntityScalarKeys = "nicknames";
+const grades:    EntityScalarKeys<Entity> = "grades";
+const nicknames: EntityScalarKeys<Entity> = "nicknames";
 ```
 
 ### EntityListKeys
@@ -113,10 +113,10 @@ interface Entity {
 }
 
 // Valid assignment ✅
-const grades:    EntityListKeys = "grades";
-const nicknames: EntityListKeys = "nicknames";
+const grades:    EntityListKeys<Entity> = "grades";
+const nicknames: EntityListKeys<Entity> = "nicknames";
 
 // Invalid for assigning scalar associated fields ❌
-const id:   EntityListKeys = "id";
-const name: EntityListKeys = "name";
+const id:   EntityListKeys<Entity> = "id";
+const name: EntityListKeys<Entity> = "name";
 ```

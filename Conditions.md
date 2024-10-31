@@ -104,7 +104,7 @@ condition = {
 
 ## List conditions
 
-The `WhereCondition` makes use of the `ListOperator` type to handle conditions on list fields.
+The `WhereCondition` makes use of the [list operator](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#list-operators) types to handle conditions on list fields.
 
 Both entity and primitive elements are supported to create the list conditions.
 

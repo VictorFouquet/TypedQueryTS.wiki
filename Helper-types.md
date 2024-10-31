@@ -54,7 +54,28 @@ q = {
 q = { };
 ```
 
+### ExactlyOne
+
 - `ExactlyOne<T>` ensures an object has exactly one field and this field must be a field contained in type T
+
+
+```typescript
+let q: ExactlyOne<{ id: number, name: string }>;
+
+// Valid with exactly one key ✅
+q = {
+  id: 0
+};
+
+// Invalid with combination of keys ❌
+q = {
+  id: 0,
+  name: "john"
+};
+
+// Invalid empty object ❌
+q = { };
+```
 
 ## Data extraction types
 

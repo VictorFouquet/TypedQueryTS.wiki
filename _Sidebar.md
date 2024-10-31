@@ -7,9 +7,9 @@
 ## Selecting
 - [Selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting)
 
-## Ordering
-- [Ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Ordering#ordering)
-- [Hierarchical Ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Ordering#hierarchical-ordering)
+## Sorting
+- [Ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting#ordering)
+- [Hierarchical Ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting#hierarchical-ordering)
 
 ## Filtering
 - [Where Clause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering#where-clause)

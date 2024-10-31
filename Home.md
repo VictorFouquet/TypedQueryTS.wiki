@@ -18,17 +18,13 @@ More details in the [selecting](https://github.com/VictorFouquet/TypedQueryTS/wi
 
 ## Ordering
 
-Ordering types are the building blocks for typing an `orderBy` clause.
+Ordering types are the building blocks for typing an `orderBy` clause that :
 
-They take a generic argument from which they can extract the fields usable for sorting.
-
-The extracted fields must be associated to an `OrderByOperator`, i.e. `asc | desc`.
-
-They allow ordering by relational fields and nested entities.
-
-They also allow hierarchical ordering when provided with a list of ordering statements.
-
-They don't allow ordering by array fields.
+- takes a generic argument from which they can extract the fields usable for sorting
+- constrains extracted fields to be associated to an `OrderByOperator`, i.e. `asc | desc`
+- allows ordering by relational fields and nested entities
+- allow hierarchical ordering when provided with a list of ordering statements
+- forbids ordering by array fields
 
 More details in the [ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Ordering) section.
 

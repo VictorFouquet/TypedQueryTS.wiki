@@ -92,8 +92,8 @@ interface Entity {
 }
 
 // Valid assignment ✅
-const id:   EntityScalarKeys = "id";
-const name: EntityScalarKeys = "name";
+const id:   EntityScalarKeys<Entity> = "id";
+const name: EntityScalarKeys<Entity> = "name";
 
 // Invalid for assigning array associated fields ❌
 const grades:    EntityScalarKeys<Entity> = "grades";

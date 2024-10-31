@@ -32,7 +32,7 @@ They don't allow ordering by array fields.
 
 More details in the [ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Ordering) section.
 
-## Conditions
+## Where clause
 
 Condition types are the main building blocks for typing a `where` clause.
 
@@ -44,7 +44,7 @@ Logical operations `or` and `not` can be implemented at the condition's root lev
 
 By default, the association of fields inside the condition object is set to a logical `and`.
 
-More details in the [conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Conditions) section.
+More details in the [where clause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Where-Clause) section.
 
 ## Operations
 

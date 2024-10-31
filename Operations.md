@@ -23,16 +23,16 @@ Examples
 
 ```typescript
 let operation: NumericalOperation;
-operation = { "eq":  0 };            // Valid strict equality
-operation = { "gte": 0 };            // Valid range with one bound
-operation = { "gt":  0, "lte": 10 }; // Valid range with upper and lower bounds
+operation = { "eq":  0 };            // Valid strict equality ✅
+operation = { "gte": 0 };            // Valid range with one bound ✅
+operation = { "gt":  0, "lte": 10 }; // Valid range with upper and lower bounds ✅
 
-// Valid though the created range would be empty as the association is AND
+// Valid though the created range would be empty as the association is AND ✅
 operation = { "lt":  0, "gt": 10 };
 
-operation = { "eq": 0, "lt": 10 }          // Invalid for equal being exclusive
-operation = { "lt": 0, "lte": 0 }          // Invalid for combining two lower bounds
-operation = { "gt": 0, "lt": new Date() }; // Invalid for combining two different types
+operation = { "eq": 0, "lt": 10 }          // Invalid for equal being exclusive ❌
+operation = { "lt": 0, "lte": 0 }          // Invalid for combining two lower bounds ❌
+operation = { "gt": 0, "lt": new Date() }; // Invalid for combining two different types ❌
 ```
 
 ## Literal operations
@@ -45,15 +45,15 @@ Examples
 
 ```typescript
 let operation: LiteralOperation;
-operation = { "eq":  "abc" };        // Valid strict equality
-operation = { "contains": "abc" };   // Valid single operation
-operation = {                        // Valid combination of operators
+operation = { "eq":  "abc" };        // Valid strict equality ✅
+operation = { "contains": "abc" };   // Valid single operation ✅
+operation = {                        // Valid combination of operators ✅
     "startswith": "abc", 
     "contains":   "def",
     "endswith":   "ghi"
 };
 
-// Invalid for equal operator being exclusive
+// Invalid for equal operator being exclusive ❌
 operation = { "eq": "abc", "contains": "abc" };
 ```
 
@@ -65,9 +65,9 @@ Examples
 
 ```typescript
 let operation: BooleanOperation;
-operation = { "is":  true };         // Valid single operation
-operation = { "not": false };        // Valid single operation
+operation = { "is":  true };         // Valid single operation ✅
+operation = { "not": false };        // Valid single operation ✅
 
-// Invalid for combining boolean operators
+// Invalid for combining boolean operators ❌
 operation = { "is": true, "not": false };
 ```

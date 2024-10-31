@@ -1,4 +1,4 @@
-Operations are designed to enforce the constraints that define the relation between operators and the values that can be associated with them.
+Operations are designed to enforce the constraints that define the relation between [operators](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator) and the values that can be associated with them.
 
 They act like type guards to make sure that the association of an operator to a value semantically makes sense.
 

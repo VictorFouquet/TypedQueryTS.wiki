@@ -20,7 +20,7 @@ interface Address {
 
 ### Ordering
 
-- An ordering query can be built using any of the entity's primitive field associated to an `OrderByOperator`
+- An ordering query can be built using any of the entity's primitive field associated to an [order by operator](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#orderby-operators)
 - An ordering query can be built using any of the entity's nested objects fields associated to a nested `Ordering` query object
 - An ordering query cannot be built using array fields, either they contain primitive or objects
 

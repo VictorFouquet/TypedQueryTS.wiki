@@ -32,9 +32,9 @@ They don't allow ordering by array fields.
 
 More details in the [ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Ordering) section.
 
-## Where clause
+## Filtering
 
-Condition types are the main building blocks for typing a `where` clause.
+Condition types are the main building blocks for typing a [WhereClause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering#where-clause).
 
 `WhereCondition` type takes a generic argument from which it can extract the queryable fields.
 
@@ -44,9 +44,11 @@ Logical operations `or` and `not` can be implemented at the condition's root lev
 
 By default, the association of fields inside the condition object is set to a logical `and`.
 
-More details in the [where clause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Where-Clause) section.
+More details in the [filtering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering) section.
 
-## Operations
+## Building blocks
+
+### Operations
 
 Operations are designed to enforce the constraints that define the relation between [operators](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator) and the values that can be associated with them.
 
@@ -62,7 +64,7 @@ Same for an operation that queries a Date that is both gte an other date and lt 
 
 More details in the [operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations) section.
 
-## Operators
+### Operators
 
 The library provides different `Operators` to help implement the logic when building a query.
 
@@ -72,8 +74,7 @@ They are narrowed by the different types that they can be associated to, for exa
 
 More details in the [operators](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator) section.
 
-
-## Helpers
+### Helpers
 
 The library provides different shared helper types to ease the building of queries by not redefining the same constraints several times.
 

@@ -22,6 +22,29 @@ interface Todo {
     title: string
 }
 ```
+## Where clause
+
+- `WhereClause` type is an object that must contain the `where` key and a single or combined condition(s) object.
+
+Here is an example of a complex `WhereClause`, combining `ScalarCondition`, `ListCondition` and `LogicalCondition` objects : 
+
+```typescript
+const whereClause: WhereClause<User> = {
+    where: {                                            // Select users where :
+        id: { gt: 0, lte: 100 },                        // id is in range ]0, 100]
+        firstname: 'John',                              // and first name is John
+        or: [
+            { address: { zipcode: 12345 } },            // and address' zipcode is 123456
+            { address: { city: { startswith: "New" }} } // or address' city starts with "New"
+        ],
+        not: {                                          // and hasn't some todos with "work" in their title
+            todos: { 
+                some: { title: { contains: "work" } }
+            }
+        }, 
+    }
+};
+```
 
 ## Scalar conditions
 

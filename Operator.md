@@ -24,6 +24,9 @@ Used as a key-type association constraint in [boolean operations](https://github
 - `is | not`: Boolean operators, as `BooleanOperator`, can be used for `boolean`
 
 ## List Operators
+
+Used as a key-type association constraint in [boolean operationslist conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Conditions#list-conditions)
+
 - `some | all | none`: Array operators as `ListOperator`, can be used for array with any element type
 
 ## Logical Operators

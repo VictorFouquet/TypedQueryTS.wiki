@@ -6,7 +6,19 @@ Light weight, it doesn't depend on any external dependency itself, and is aimed 
 
 ## Operations
 
-[operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations)
+Operations are designed to enforce the constraints that define the relation between [operators](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator) and the values that can be associated with them.
+
+They act like type guards to make sure that the association of an operator to a value semantically makes sense.
+
+For instance:
+
+Creating an operation that queries a number that contains a value would not make sense.
+
+Same for an operation that queries a number that is both eq to and lt, or both gt and gte an other number.
+
+Same for an operation that queries a Date that is both gte an other date and lt a number.
+
+More details in the [operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations) section.
 
 ## Operators
 

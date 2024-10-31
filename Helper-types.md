@@ -113,10 +113,10 @@ interface Entity {
 }
 
 // Valid assignment ✅
-const grades:    EntityScalarKeys = "grades";
-const nicknames: EntityScalarKeys = "nicknames";
+const grades:    EntityListKeys = "grades";
+const nicknames: EntityListKeys = "nicknames";
 
 // Invalid for assigning scalar associated fields ❌
-const id:   EntityScalarKeys = "id";
-const name: EntityScalarKeys = "name";
+const id:   EntityListKeys = "id";
+const name: EntityListKeys = "name";
 ```

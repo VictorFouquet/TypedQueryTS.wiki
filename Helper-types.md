@@ -11,8 +11,21 @@ The following types are combined under the `Primitive` type :
 As `number` and `Date` support the same operations, they are combined under `Numeric` type.
 
 ```typescript
-type Numeric = number | Date;
-type Primitive = Numeric | string | boolean;
+// Valid assignments
+const num:  Primitive = 0;
+const date: Primitive = new Date();
+const str:  Primitive = "";
+const bool: Primitive = true;
+
+const narrowNum:  Numerical = 0;
+const narrowDate: Numerical = new Date();
+
+// Invalid assignments
+const obj: Primitive = { };
+const arr: Primitive = [ ];
+
+const narrowStr:  Numerical = "";
+const narrowBool: Numerical = true;
 ```
 
 ## Structural constraint types

@@ -4,6 +4,10 @@
 
 Light weight, it doesn't depend on any external dependency itself, and is aimed at decoupling a core application from any query related module, including ORMs, providing a backbone for building queries in typed trees that can then be seamlessly translated to any target ORM or raw query language.
 
+## Operations
+
+[operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations)
+
 ## Operators
 
 The library provides different `Operators` to help implement the logic when building a query.

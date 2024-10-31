@@ -30,6 +30,9 @@ Used as a key-type association constraint in [list conditions](https://github.co
 - `some | all | none`: Array operators as `ListOperator`, can be used for array with any element type
 
 ## Logical Operators
+
+Used as a key-type association constraint in [list conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Conditions#logical-conditions)
+
 - `not | or`: Logical operators as `LogicalOperator`, can be used for a sub query object
 
 ## OrderBy Operators

@@ -2,14 +2,6 @@ Operations are designed to enforce the constraints that define the relation betw
 
 They act like type guards to make sure that the association of an operator to a value semantically makes sense.
 
-For instance: 
-
-Creating an operation that queries a `number` that `contains` a value would not make sense.
-
-Same for an operation that queries a `number` that is both `eq` to and `lt`, or both `gt` and `gte` an other number.
-
-Same for an operation that queries a `Date` that is both `gte` an other date and `lt` a number.
-
 ## Numerical operations
 
 - A numerical operation allows to combine a numerical operator to a `number` or a `Date`

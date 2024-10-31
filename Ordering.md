@@ -1,4 +1,22 @@
+The following example objects will be used to illustrate the different conditions that can be built in the next sections :
 
+```typescript
+interface User {
+    id: number
+    firstname: string,
+    lastname: string,
+    address: Address,
+    grades: number[],
+    locations: Address[],
+};
+
+interface Address {
+    streetNumber: number,
+    streetName: string,
+    zipcode: number,
+    city: string
+};
+```
 
 ### Ordering
 
@@ -10,34 +28,37 @@ Examples:
 ```typescript
 let orderBy: Ordering<User>;
 
+// Order users by ascending id ✅
 orderBy = {
     id: 'asc'
 };
 
+// Order users by descending name ✅
 orderBy = {
     firstname: 'desc'
 };
 
+// Order users by nested ascending address' city ✅
 orderBy = {
     address: {
         city: 'asc'
     }
 };
 
-// Invalid for ordering by two fields
+// Invalid for ordering by two fields ❌
 orderBy = {
     id: 'asc',
     firstname: 'desc'
 }
 
-// Invalid for ordering by arrays
+// Invalid for ordering by arrays ❌
 orderBy = {
     grades: 'asc'
 };
 
 orderBy = {
-    todos: {
-        titles: 'desc'
+    locations: {
+        city: 'desc'
     }
 };
 ```
@@ -52,8 +73,8 @@ Examples:
 let orderBy: HierarchicalOrdering<User>;
 
 orderBy = [
-    { id: 'asc'},                 // Order by id
-    { firstname: 'desc' },        // then by firstname
-    { address: { city: 'asc' } }  // then by address' city
+    { id: 'asc'},                 // Order by id ✅
+    { firstname: 'desc' },        // then by firstname ✅
+    { address: { city: 'asc' } }  // then by address' city ✅
 ];
 ```

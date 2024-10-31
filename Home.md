@@ -4,6 +4,20 @@
 
 Light weight, it doesn't depend on any external dependency itself, and is aimed at decoupling a core application from any query related module, including ORMs, providing a backbone for building queries in typed trees that can then be seamlessly translated to any target ORM or raw query language.
 
+## Conditions
+
+Condition types are the main building blocks for typing a `where` clause.
+
+`WhereCondition` type takes a generic argument from which it can extract the queryable fields.
+
+It allows to build sub-conditions on nested entities and collections contained in the main object.
+
+Logical operations `or` and `not` can be implemented at the condition's root level.
+
+By default, the association of fields inside the condition object is set to a logical `and`.
+
+More details in the [conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Conditions) section.
+
 ## Operations
 
 Operations are designed to enforce the constraints that define the relation between [operators](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator) and the values that can be associated with them.

@@ -1,5 +1,3 @@
-## Operator types
-
 The library provides different `Operators` to help implement the logic when building a query.
 
 ## Equality Operator

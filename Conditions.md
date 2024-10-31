@@ -1,13 +1,3 @@
-Condition types are the main building blocks for typing a `where` clause.
-
-`WhereCondition` type takes a generic argument from which it can extract the queryable fields.
-
-It allows to build sub-conditions on nested entities and collections contained in the main object.
-
-Logical operations `or` and `not` can be implemented at the condition's root level.
-
-By default, the association of fields inside the condition object is set to a logical `and`.
-
 The following example objects will be used to illustrate the different conditions that can be built in the next sections :
 
 ```typescript

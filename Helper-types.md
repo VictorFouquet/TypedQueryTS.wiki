@@ -79,5 +79,46 @@ q = { };
 
 ## Data extraction types
 
+Helper types provided to help the extraction of key-value pairs contained in a given object.
+
+### EntityScalarKeys
+
 - `EntityScalarKeys<T>` extracts all the fields of a type T whose value is a scalar as a string union
+
+```typescript
+interface Entity {
+  id: number,
+  name: string,
+  grades: number[],
+  nicknames: string[]
+}
+
+// Valid assignment ✅
+const id:   EntityScalarKeys = "id";
+const name: EntityScalarKeys = "name";
+
+// Invalid for assigning array associated fields ❌
+const grades:    EntityScalarKeys = "grades";
+const nicknames: EntityScalarKeys = "nicknames";
+```
+
+### EntityListKeys
+
 - `EntityListKeys<T>` extracts all the fields of a type T whose value is an array as a string union
+
+```typescript
+interface Entity {
+  id: number,
+  name: string,
+  grades: number[],
+  nicknames: string[]
+}
+
+// Valid assignment ✅
+const grades:    EntityScalarKeys = "grades";
+const nicknames: EntityScalarKeys = "nicknames";
+
+// Invalid for assigning scalar associated fields ❌
+const id:   EntityScalarKeys = "id";
+const name: EntityScalarKeys = "name";
+```

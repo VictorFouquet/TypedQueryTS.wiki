@@ -16,7 +16,7 @@ It doesn't allow direct selections on nested arrays, those cases should be handl
 
 More details in the [selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting) section.
 
-## Ordering
+## Sorting
 
 Ordering types are the building blocks for typing an `orderBy` clause that :
 
@@ -26,7 +26,7 @@ Ordering types are the building blocks for typing an `orderBy` clause that :
 - allow hierarchical ordering when provided with a list of ordering statements
 - forbids ordering by array fields
 
-More details in the [ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Ordering) section.
+More details in the [ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting) section.
 
 ## Filtering
 

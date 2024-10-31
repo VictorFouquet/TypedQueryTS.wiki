@@ -18,7 +18,7 @@ They also allow hierarchical ordering when provided with a list of ordering stat
 
 They don't allow ordering by array fields.
 
-More details in the [conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Ordering) section.
+More details in the [ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Ordering) section.
 
 ## Conditions
 

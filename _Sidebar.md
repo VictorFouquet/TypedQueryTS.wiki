@@ -1,7 +1,8 @@
 ## Home
 - [Overview](https://github.com/VictorFouquet/TypedQueryTS/wiki)
+- [Selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki#selecting)
 - [Filtering](https://github.com/VictorFouquet/TypedQueryTS/wiki#filtering)
-- [Operations](https://github.com/VictorFouquet/TypedQueryTS/wiki#operations)
+- [Ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki#ordering)
 - [Building Blocks](https://github.com/VictorFouquet/TypedQueryTS/wiki#building-blocks)
 
 ## Query clauses

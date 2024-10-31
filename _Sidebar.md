@@ -5,6 +5,9 @@
 - [Operators](https://github.com/VictorFouquet/TypedQueryTS/wiki#operators)
 - [Helpers](https://github.com/VictorFouquet/TypedQueryTS/wiki#helpers)
 
+## Selecting
+- [Selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting)
+
 ## Ordering
 - [Ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Ordering#ordering)
 - [Hierarchical Ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Ordering#hierarchical-ordering)

@@ -37,7 +37,7 @@ Used as a key-type association constraint in [logical conditions](https://github
 
 ## OrderBy Operators
 
-Used as a key-type association constraint in [ordering operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting)
+Used as a key-type association constraint in [sorting operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting)
 
 - `asc | desc`: OrderBy operators as `OrderByOperator`, can be associated to any `Ordering` field query
 

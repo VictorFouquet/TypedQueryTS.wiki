@@ -4,7 +4,7 @@
 - [Operations](https://github.com/VictorFouquet/TypedQueryTS/wiki#operations)
 - [Building Blocks](https://github.com/VictorFouquet/TypedQueryTS/wiki#building-blocks)
 
-## [Selecting] (https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting)
+## [Selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting)
 - [Selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting)
 
 ## [Sorting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting)

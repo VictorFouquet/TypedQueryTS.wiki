@@ -4,6 +4,18 @@
 
 Light weight, it doesn't depend on any external dependency itself, and is aimed at decoupling a core application from any query related module, including ORMs, providing a backbone for building queries in typed trees that can then be seamlessly translated to any target ORM or raw query language.
 
+## Selecting
+
+Selection type is the building blocks for typing a `select` clause.
+
+`Selection` type takes a generic argument from which it can extract the selectable fields.
+
+It also allows to build sub-selections on nested entities and flat arrays contained in the main object.
+
+It doesn't allow direct selections on nested arrays, those cases should be handled by flat arrays of objects containing flat arrays themselves.
+
+More details in the [selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting) section.
+
 ## Ordering
 
 Ordering types are the building blocks for typing an `orderBy` clause.

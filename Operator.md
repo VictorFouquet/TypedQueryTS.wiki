@@ -25,19 +25,19 @@ Used as a key-type association constraint in [boolean operations](https://github
 
 ## List Operators
 
-Used as a key-type association constraint in [list conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Conditions#list-conditions)
+Used as a key-type association constraint in [list conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering#list-conditions)
 
 - `some | all | none`: Array operators as `ListOperator`, can be used for array with any element type
 
 ## Logical Operators
 
-Used as a key-type association constraint in [logical conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Conditions#logical-conditions)
+Used as a key-type association constraint in [logical conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering#logical-conditions)
 
 - `not | or`: Logical operators as `LogicalOperator`, can be used for a sub query object
 
 ## OrderBy Operators
 
-Used as a key-type association constraint in [ordering operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Ordering)
+Used as a key-type association constraint in [ordering operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting)
 
 - `asc | desc`: OrderBy operators as `OrderByOperator`, can be associated to any `Ordering` field query
 

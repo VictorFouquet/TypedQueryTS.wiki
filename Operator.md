@@ -22,7 +22,13 @@ The library provides different `Operators` to help implement the logic when buil
 ## Logical Operators
 - `not | or`: Logical operators as `LogicalOperator`, can be used for a sub query object
 
+## OrderBy Operators
+- `asc | desc`: OrderBy operators as `OrderByOperator`, can be associated to any `Ordering` field query
+
 ## Infer Operator Util
+
 An operator util type to infer the value of an operator from the type of a target value is provided as `InferOperator<T>`.
+
+**This util type can only be used to retrieve the operators that can be associated to a primitive**, i.e. `NumericalOperator`, `LiteralOperator` and `BooleanOperator`
 
 This util type enforces the previously described operator-value constraints.

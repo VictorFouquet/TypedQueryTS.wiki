@@ -25,7 +25,7 @@ Used as a key-type association constraint in [boolean operations](https://github
 
 ## List Operators
 
-Used as a key-type association constraint in [boolean operationslist conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Conditions#list-conditions)
+Used as a key-type association constraint in [list conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Conditions#list-conditions)
 
 - `some | all | none`: Array operators as `ListOperator`, can be used for array with any element type
 

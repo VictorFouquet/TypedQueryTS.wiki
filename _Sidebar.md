@@ -2,6 +2,10 @@
 - [Overview](https://github.com/VictorFouquet/TypedQueryTS/wiki#overview)
 - [Helpers](https://github.com/VictorFouquet/TypedQueryTS/wiki#helpers)
 
+## Operations
+- [Numerical Operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations#numerical-operations)
+- [Literal Operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations#literal-operations)
+- [Boolean Operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations#boolean-operations)
 ## Operators
 - [Equality](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#equality-operator)
 - [Numerical](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#numerical-operators)

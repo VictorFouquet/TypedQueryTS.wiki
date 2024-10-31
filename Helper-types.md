@@ -1,5 +1,3 @@
-The library provides different helper types
-
 ## Primitive helper types
 
 The following types are combined under the `Primitive` type :

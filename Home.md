@@ -4,6 +4,17 @@
 
 Light weight, it doesn't depend on any external dependency itself, and is aimed at decoupling a core application from any query related module, including ORMs, providing a backbone for building queries in typed trees that can then be seamlessly translated to any target ORM or raw query language.
 
+## Operators
+
+The library provides different `Operators` to help implement the logic when building a query.
+
+Operators are defined as union of strings to represent the different operations supported by the library.
+
+They are narrowed by the different types that they can be associated to, for example `NumericalOperator` can be linked to `number` or `Date` to create a `NumericalOperation`.
+
+More details in the [operators](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator) section.
+
+
 ## Helpers
 
 The library provides different shared helper types to ease the building of queries by not redefining the same constraints several times.

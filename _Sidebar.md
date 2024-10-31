@@ -1,9 +1,8 @@
 ## Home
 - [Overview](https://github.com/VictorFouquet/TypedQueryTS/wiki#overview)
-- [Conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki#conditions)
+- [Filtering](https://github.com/VictorFouquet/TypedQueryTS/wiki#filtering)
 - [Operations](https://github.com/VictorFouquet/TypedQueryTS/wiki#operations)
-- [Operators](https://github.com/VictorFouquet/TypedQueryTS/wiki#operators)
-- [Helpers](https://github.com/VictorFouquet/TypedQueryTS/wiki#helpers)
+- [Building Blocks)(https://github.com/VictorFouquet/TypedQueryTS/wiki#building-blocks)
 
 ## Selecting
 - [Selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting)

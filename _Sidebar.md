@@ -1,17 +1,17 @@
-## Home
+## [Home](https://github.com/VictorFouquet/TypedQueryTS/wiki)
 - [Overview](https://github.com/VictorFouquet/TypedQueryTS/wiki#overview)
 - [Filtering](https://github.com/VictorFouquet/TypedQueryTS/wiki#filtering)
 - [Operations](https://github.com/VictorFouquet/TypedQueryTS/wiki#operations)
 - [Building Blocks](https://github.com/VictorFouquet/TypedQueryTS/wiki#building-blocks)
 
-## Selecting
+## [Selecting] (https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting)
 - [Selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting)
 
-## Sorting
+## [Sorting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting)
 - [Ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting#ordering)
 - [Hierarchical Ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting#hierarchical-ordering)
 
-## Filtering
+## [Filtering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering)
 - [Where Clause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering#where-clause)
 - [Scalar Conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering#scalar-conditions)
 - [List Conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering#list-conditions)
@@ -19,12 +19,12 @@
 
 ## Building Blocks
 
-### Operations
+### [Operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations)
 - [Numerical Operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations#numerical-operations)
 - [Literal Operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations#literal-operations)
 - [Boolean Operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations#boolean-operations)
 
-### Operators
+### [Operators](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator)
 - [Equality](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#equality-operator)
 - [Numerical](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#numerical-operators)
 - [Literal](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#literal-operators)
@@ -34,7 +34,7 @@
 - [OrderBy](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#orderby-operators)
 - [InferOperator](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operator#infer-operator-util)
 
-### Helpers
+### [Helpers](https://github.com/VictorFouquet/TypedQueryTS/wiki/Helper-types)
 - [Primitives](https://github.com/VictorFouquet/TypedQueryTS/wiki/Helper-types#primitive-helper-types)
 - [Structural Constraints](https://github.com/VictorFouquet/TypedQueryTS/wiki/Helper-types#structural-constraint-types)
 - [Data extraction](https://github.com/VictorFouquet/TypedQueryTS/wiki/Helper-types#data-extraction-types)

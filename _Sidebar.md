@@ -12,11 +12,11 @@
 - [Ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Ordering#ordering)
 - [Hierarchical Ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Ordering#hierarchical-ordering)
 
-## Where Clause
-- [Where](https://github.com/VictorFouquet/TypedQueryTS/wiki/Where-Clause#where-clause)
-- [Scalar Conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Where-Clause#scalar-conditions)
-- [List Conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Where-Clause#list-conditions)
-- [Logical Conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Where-Clause#logical-conditions)
+## Filtering
+- [Where Clause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering#where-clause)
+- [Scalar Conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering#scalar-conditions)
+- [List Conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering#list-conditions)
+- [Logical Conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering#logical-conditions)
 
 ## Operations
 - [Numerical Operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations#numerical-operations)

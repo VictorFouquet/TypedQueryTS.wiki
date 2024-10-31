@@ -36,6 +36,9 @@ Used as a key-type association constraint in [logical conditions](https://github
 - `not | or`: Logical operators as `LogicalOperator`, can be used for a sub query object
 
 ## OrderBy Operators
+
+Used as a key-type association constraint in [logical conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Ordering)
+
 - `asc | desc`: OrderBy operators as `OrderByOperator`, can be associated to any `Ordering` field query
 
 ## Infer Operator Util

@@ -1,6 +1,17 @@
-# Helper types
-
 The library provides different helper types
+
+## Primitive helper types
+
+Are considered `Primitive` :
+- number
+- Date 
+- string
+- boolean
+
+```typescript
+type Numeric = number | Date;
+type Primitive = Numeric | string | boolean;
+```
 
 ## Structural constraint types
 

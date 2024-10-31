@@ -2,7 +2,7 @@
 - [Overview](https://github.com/VictorFouquet/TypedQueryTS/wiki#overview)
 - [Filtering](https://github.com/VictorFouquet/TypedQueryTS/wiki#filtering)
 - [Operations](https://github.com/VictorFouquet/TypedQueryTS/wiki#operations)
-- [Building Blocks)(https://github.com/VictorFouquet/TypedQueryTS/wiki#building-blocks)
+- [Building Blocks](https://github.com/VictorFouquet/TypedQueryTS/wiki#building-blocks)
 
 ## Selecting
 - [Selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting)

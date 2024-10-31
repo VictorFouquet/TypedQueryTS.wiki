@@ -4,6 +4,22 @@
 
 Light weight, it doesn't depend on any external dependency itself, and is aimed at decoupling a core application from any query related module, including ORMs, providing a backbone for building queries in typed trees that can then be seamlessly translated to any target ORM or raw query language.
 
+## Ordering
+
+Ordering types are the building blocks for typing an `orderBy` clause.
+
+They take a generic argument from which they can extract the fields usable for sorting.
+
+The extracted fields must be associated to an `OrderByOperator`, i.e. `asc | desc`.
+
+They allow ordering by relational fields and nested entities.
+
+They also allow hierarchical ordering when provided with a list of ordering statements.
+
+They don't allow ordering by array fields.
+
+More details in the [conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Ordering) section.
+
 ## Conditions
 
 Condition types are the main building blocks for typing a `where` clause.

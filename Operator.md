@@ -4,14 +4,23 @@ The library provides different `Operators` to help implement the logic when buil
 - `eq` : Equality operator as `EqualityOp`, can be used for any primitive besides `boolean`
 
 ## Numerical Operators
+
+Used as a key-type association constraint in [numerical operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations#numerical-operations)
+
 - `lt | lte`: Lower bound operators as `LowerOp`, can be used for `number` and `Date`
 - `gt | gte`: Upper bound operators as `UpperOp`, can be used for `number` and `Date`
 - `eq | gt | gte | lt | lte`: Numerical operators as `NumericalOperator`, can be used for `number` and `Date`
 
 ## Literal Operators
+
+Used as a key-type association constraint in [literal operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations#literal-operations)
+
 - `eq | contains | startswith | endswith`: Literal operators as `LiteralOperator`, can be used for `string`
 
 ## Boolean Operators
+
+Used as a key-type association constraint in [boolean operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations#boolean-operations)
+
 - `is | not`: Boolean operators, as `BooleanOperator`, can be used for `boolean`
 
 ## List Operators

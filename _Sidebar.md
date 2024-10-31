@@ -1,17 +1,19 @@
-## [Home](https://github.com/VictorFouquet/TypedQueryTS/wiki)
-- [Overview](https://github.com/VictorFouquet/TypedQueryTS/wiki#overview)
+## Home
+- [Overview](https://github.com/VictorFouquet/TypedQueryTS/wiki)
 - [Filtering](https://github.com/VictorFouquet/TypedQueryTS/wiki#filtering)
 - [Operations](https://github.com/VictorFouquet/TypedQueryTS/wiki#operations)
 - [Building Blocks](https://github.com/VictorFouquet/TypedQueryTS/wiki#building-blocks)
 
-## [Selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting)
+## Query clauses
+
+### [Selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting)
 - [Selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting)
 
-## [Sorting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting)
+### [Sorting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting)
 - [Ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting#ordering)
 - [Hierarchical Ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting#hierarchical-ordering)
 
-## [Filtering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering)
+### [Filtering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering)
 - [Where Clause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering#where-clause)
 - [Scalar Conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering#scalar-conditions)
 - [List Conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering#list-conditions)

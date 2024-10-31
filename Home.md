@@ -28,15 +28,12 @@ More details in the [sorting](https://github.com/VictorFouquet/TypedQueryTS/wiki
 
 ## Filtering
 
-Condition types are the main building blocks for typing a [WhereClause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering#where-clause).
+Condition types are the main building blocks for typing a [where clause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering#where-clause) that :
 
-`WhereCondition` type takes a generic argument from which it can extract the queryable fields.
-
-It allows to build sub-conditions on nested entities and collections contained in the main object.
-
-Logical operations `or` and `not` can be implemented at the condition's root level.
-
-By default, the association of fields inside the condition object is set to a logical `and`.
+- takes a generic argument from which it can extract the queryable fields.
+- allows to build sub-conditions on nested entities and collections contained in the main object.
+- allows logical operations `or` and `not` to be implemented at the condition's root level.
+- sets the combined association of fields inside the condition object to logical `and` by default.
 
 More details in the [filtering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering) section.
 

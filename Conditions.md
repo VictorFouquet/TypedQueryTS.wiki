@@ -46,10 +46,10 @@ Examples:
 ```typescript
 let condition: WhereCondition<User>;
 
-condition = { // Simple condition to get user by id
+condition = { // Simple condition to get user by id ✅
     id: 5
 };
-// Composed condition combining both direct equality and LiteralOperation
+// Composed condition combining both direct equality and LiteralOperation ✅
 condition = {
     firstname: {
         startswith: "J", endswith: "n"
@@ -57,7 +57,7 @@ condition = {
     lastname: "Doe"
 };
 
-// Invalid as User interface doesn't contain an email field
+// Invalid as User interface doesn't contain an email field ❌
 condition = {
     email: "abc@mail.com"
 }
@@ -72,20 +72,22 @@ Examples:
 ```typescript
 let condition: WhereCondition<User>;
 
-// Nested condition getting users whose address' zipcode equals 123456
+// Nested condition getting users whose address' zipcode equals 123456 ✅
 condition = {
     address: {
         zipcode: 12345
     }
 };
-// Composed condition on nested entity field
+
+// Composed condition on nested entity field ✅
 condition = {
     address: {
         street: "Main Street",
         city: { contains: "city" }
     }
 };
-// Composed condition combining primitive and nested entity condition
+
+// Composed condition combining primitive and nested entity condition ✅
 condition = {
     lastname: "Doe",
     address: {
@@ -94,7 +96,7 @@ condition = {
     }
 };
 
-// Invalid as nested Address interface doesn't contain a state field
+// Invalid as nested Address interface doesn't contain a state field ❌
 condition = {
     address: { state: "State" }
 }
@@ -119,21 +121,21 @@ Examples:
 
 ```typescript
 let conditon: WhereCondition<User>;
-// Condition to get all users who have at least one 5 in their grades
+// Condition to get all users who have at least one 5 in their grades ✅
 condition = {
     grades: {
         some: 5
     }
 };
 
-// Condition to get all users who have none of their grades between 5 and 15
+// Condition to get all users who have none of their grades between 5 and 15 ✅
 condition = {
     grades: {
         none: { gte: 5, lte: 15}
     }
 };
 
-// Invalid for combining two list conditions inside the same field
+// Invalid for combining two list conditions inside the same field ❌
 condition = {
     grades: {
         all: 5,
@@ -152,7 +154,7 @@ Examples:
 ```typescript
 let conditon: WhereCondition<User>;
 
-// Condition to get all users who have at least one todo with title "Todo" in their todos
+// Condition to get all users who have at least one todo with title "Todo" in their todos ✅
 condition = {
     todos: {
         some: {
@@ -173,7 +175,7 @@ Examples:
 ```typescript
 let conditon: WhereCondition<User>;
 
-// Condition to get users whose binary grid has at least one row with all values set to true
+// Condition to get users whose binary grid has at least one row with all values set to true ✅
 condition = {
     binGrid: {
         some: {
@@ -198,7 +200,7 @@ Examples:
 ```typescript
 let condition: WhereCondition<User>;
 
-// Get users whose id is either 0 or 1
+// Get users whose id is either 0 or 1 ✅
 condition = {
     or: [
         { id: 0 },
@@ -206,7 +208,7 @@ condition = {
     ]
 };
 
-// Get users whose name starts with John or ends with Doe
+// Get users whose name starts with John or ends with Doe ✅
 condition = {
     or: [
         { name: { startswith: "John" } },
@@ -224,12 +226,12 @@ Examples:
 ```typescript
 let condition: WhereCondition<User>;
 
-// Get users whose id is not 0
+// Get users whose id is not 0 ✅
 condition = {
     not: { id: 0 }
 };
 
-// Get users whose name does not starts with John
+// Get users whose name does not starts with John ✅
 condition = {
     not: { 
         name: { startswith: "John" }
@@ -246,7 +248,7 @@ Examples:
 ```typescript
 let condition: WhereCondition<User>;
 
-// Get users whose name starts with "John" OR ends with "Doe" AND is NOT "John Doe"
+// Get users whose name starts with "John" OR ends with "Doe" AND is NOT "John Doe" ✅
 condition = {
     or: [
         { name: { startswith: "John" } },

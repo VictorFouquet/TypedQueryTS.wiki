@@ -7,7 +7,7 @@
 
 ## Query clauses
 
-### [Selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting#select-clause)
+### [Selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting)
 - [Select Clause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting#select-clause)
 - [Selection](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting#selection)
 

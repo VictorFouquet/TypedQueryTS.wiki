@@ -33,11 +33,11 @@ const whereClause: WhereClause<User> = {
     where: {                                            // Select users where :
         id: { gt: 0, lte: 100 },                        // id is in range ]0, 100]
         firstname: 'John',                              // and first name is John
-        or: [
+        OR: [
             { address: { zipcode: 12345 } },            // and address' zipcode is 123456
             { address: { city: { startswith: "New" }} } // or address' city starts with "New"
         ],
-        not: {                                          // and hasn't some todos with "work" in their title
+        NOT: {                                          // and hasn't some todos with "work" in their title
             todos: { 
                 some: { title: { contains: "work" } }
             }
@@ -215,7 +215,7 @@ let condition: WhereCondition<User>;
 
 // Get users whose id is either 0 or 1 ✅
 condition = {
-    or: [
+    OR: [
         { id: 0 },
         { id: 1 }
     ]
@@ -223,7 +223,7 @@ condition = {
 
 // Get users whose name starts with John or ends with Doe ✅
 condition = {
-    or: [
+   OR: [
         { name: { startswith: "John" } },
         { name: { endswith: "Doe" } }
     ]
@@ -241,12 +241,12 @@ let condition: WhereCondition<User>;
 
 // Get users whose id is not 0 ✅
 condition = {
-    not: { id: 0 }
+    NOT: { id: 0 }
 };
 
 // Get users whose name does not starts with John ✅
 condition = {
-    not: { 
+    NOT: { 
         name: { startswith: "John" }
     }
 };
@@ -263,10 +263,10 @@ let condition: WhereCondition<User>;
 
 // Get users whose name starts with "John" OR ends with "Doe" AND is NOT "John Doe" ✅
 condition = {
-    or: [
+    OR: [
         { name: { startswith: "John" } },
         { name: { endswith: "Doe" } }
     ],
-    not: { name: "John Doe" }
+    NOT: { name: "John Doe" }
 };
 ```

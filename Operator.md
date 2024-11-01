@@ -21,7 +21,7 @@ Used as a key-type association constraint in [literal operations](https://github
 
 Used as a key-type association constraint in [boolean operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations#boolean-operations)
 
-- `is | not`: Boolean operators, as `BooleanOperator`, can be used for `boolean`
+- `EqualityOp | is | not`: Boolean operators, as `BooleanOperator`, can be used for `boolean`
 
 ## List Operators
 

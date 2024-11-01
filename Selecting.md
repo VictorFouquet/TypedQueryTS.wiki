@@ -24,7 +24,7 @@ interface Todo {
 }
 ```
 
-Select Clause nest a selection object under a `select` key.
+Select Clause nests a selection object under a `select` key.
 
 Examples:
 

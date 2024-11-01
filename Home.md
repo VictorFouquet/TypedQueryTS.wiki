@@ -1,6 +1,6 @@
 ## Overview
 
-**TypedQuery** is a stand-alone TypeScript type system designed to help developers abstract their queries.
+**TypedQueryTs** is a stand-alone TypeScript type system designed to help developers abstract their queries.
 
 Light weight, it doesn't depend on any external dependency itself as it is aimed at decoupling a core application from any query related module.
 

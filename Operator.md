@@ -33,7 +33,7 @@ Used as a key-type association constraint in [list conditions](https://github.co
 
 Used as a key-type association constraint in [logical conditions](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering#logical-conditions)
 
-- `not | or`: Logical operators as `LogicalOperator`, can be used for a sub query object
+- `NOT | OR`: Logical operators as `LogicalOperator`, can be used for a sub query object
 
 ## OrderBy Operators
 

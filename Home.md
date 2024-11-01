@@ -1,12 +1,12 @@
 ## Overview
 
-**TypedQuery** is a TypeScript type stand-alone helper designed to help developers abstract their queries.
+**TypedQuery** is a stand-alone TypeScript type system designed to help developers abstract their queries.
 
 Light weight, it doesn't depend on any external dependency itself as it is aimed at decoupling a core application from any query related module.
 
-The whole type system is exported as a single file in the source code at `dist/query.types.ts` for easier integration in any project.
+The whole type system is exported as a single file in the source code at `dist/query.types.ts` for easier integration to any project.
 
-The solution provides a strongly typed structure when building queries in trees, that can then be seamlessly translated to any target ORM or raw query language.
+The solution provides a strongly typed tree structure for building queries on provided reference data object, that can then be seamlessly translated to any target ORM or raw query language.
 
 It currently allows developer to type queries with `select`, `where` and `orderBy` clauses.
 

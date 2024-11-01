@@ -22,7 +22,7 @@ More details in the [selecting](https://github.com/VictorFouquet/TypedQueryTS/wi
 
 ## Sorting
 
-Ordering types are the building blocks for typing an `orderBy` clause that :
+Ordering types are the building blocks for typing an [orderBy clause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting#orderby-clause) that :
 
 - takes a generic argument from which they can extract the fields usable for sorting
 - constrains extracted fields to be associated to an `OrderByOperator`, i.e. `asc | desc`

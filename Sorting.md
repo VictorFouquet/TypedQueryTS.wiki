@@ -17,6 +17,33 @@ interface Address {
     city: string
 };
 ```
+### OrderBy Clause
+- An orderBy clause must be built by using the `orderBy` key to nest an `Ordering` or `HierarchicalOrdering` object.
+
+Examples:
+
+```typescript
+const orderById: OrderByClause<User> = {
+    orderBy: {
+        id: "asc"  // Orders by ascending id ✅
+    }
+};
+
+const orderByZipCode: OrderByClause<User> = {
+    orderBy: {
+        address: {
+            zipcode: "desc"  // Orders by address' zipcode descending id ✅
+        }
+    }
+};
+
+const orderByIdThenZipCode: OrderByClause<User> = {
+    orderBy: [
+        { id: "asc" },                   // Orders by ascending id ✅
+        { address: { zipcode: "desc" }   // Then by address' zipcode descending id ✅
+    ]
+};
+```
 
 ### Ordering
 

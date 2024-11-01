@@ -67,6 +67,7 @@ Examples
 
 ```typescript
 let operation: BooleanOperation;
+operation = { "eq":  true };         // Valid single operation ✅
 operation = { "is":  true };         // Valid single operation ✅
 operation = { "not": false };        // Valid single operation ✅
 

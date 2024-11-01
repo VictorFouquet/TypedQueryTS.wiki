@@ -1,5 +1,3 @@
-## Select clause
-
 The following objects will be used to illustrate a selection :
 
 ```typescript
@@ -23,6 +21,8 @@ interface Todo {
     ratings: number[]
 }
 ```
+
+## Select clause
 
 Select Clause nests a selection object under a `select` key.
 

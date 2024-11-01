@@ -6,7 +6,7 @@ Light weight, it doesn't depend on any external dependency itself as it is aimed
 
 The whole type system is exported as a single file in the source code at `dist/query.types.ts` for easier integration to any project.
 
-The solution provides a strongly typed tree structure for building queries on provided reference data object, that can then be seamlessly translated to any target ORM or raw query language.
+The solution provides an agnostic and strongly typed tree structure for building queries on provided reference data object, that can then be seamlessly translated to any target ORM or raw query language.
 
 It currently allows developer to type queries with `select`, `where` and `orderBy` clauses.
 

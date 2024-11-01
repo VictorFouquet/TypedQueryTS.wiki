@@ -31,6 +31,7 @@ operation = { "gt": 0, "lt": new Date() }; // Invalid for combining two differen
 
 - A single literal operator can be associated to a `string` value
 - Any combination of literal operators excluding `eq` can be associated to different or same `string` values
+- The `like` operator must be used with a pattern matching string including at least one char `'%'`
 - The `eq` operator can only be used alone and cannot be associated to another literal operator.
 
 Examples
@@ -47,6 +48,15 @@ operation = {                        // Valid combination of operators ✅
 
 // Invalid for equal operator being exclusive ❌
 operation = { "eq": "abc", "contains": "abc" };
+
+let likeOperation: LiteralOperation;
+likeOperation = { "like":  "%" };        // Matches any string ✅
+likeOperation = { "like": "%abc" };      // Equivalent to starts with ✅
+likeOperation = { "like": "abc%" };      // Equivalent to ends with ✅
+likeOperation = { "like": "%abc%" };     // Equivalent to contains ✅
+
+
+likeOperation = { "like": "abc" };      // Doesn't contain the required '%' ❌
 ```
 
 ## Boolean operations

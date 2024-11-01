@@ -12,7 +12,7 @@ It currently allows developer to type queries with `select`, `where` and `orderB
 
 ## Selecting
 
-Selection type is the building blocks for typing a `select` clause that :
+Selection type is the building blocks for typing a [select clause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting#select-clause) that :
 
 - takes a generic argument from which it can extract the selectable fields.
 - allows to build sub-selections on nested entities and flat arrays contained in the main object.

@@ -9,7 +9,7 @@
 
 ### [Selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting#select-clause)
 - [Select Clause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting#select-clause)
-- [Selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting#selecting)
+- [Selection](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting#selection)
 
 ### [Sorting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting)
 - [Ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting#ordering)

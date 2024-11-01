@@ -40,7 +40,7 @@ const orderByZipCode: OrderByClause<User> = {
 const orderByIdThenZipCode: OrderByClause<User> = {
     orderBy: [
         { id: "asc" },                   // Orders by ascending id ✅
-        { address: { zipcode: "desc" }   // Then by address' zipcode descending id ✅
+        { address: { zipcode: "desc" } } // Then by address' zipcode descending id ✅
     ]
 };
 ```

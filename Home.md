@@ -20,7 +20,9 @@ Query is the main type that should be used to build a strongly typed [query](htt
 - supports any combination of select, where and orderBy clauses
 - supports empty object assignation
 
-## Selecting
+## Query clauses
+
+### Selecting
 
 Selection type is the building blocks for typing a [select clause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting#select-clause) that :
 
@@ -30,7 +32,7 @@ Selection type is the building blocks for typing a [select clause](https://githu
 
 More details in the [selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting) section.
 
-## Sorting
+### Sorting
 
 Ordering types are the building blocks for typing an [orderBy clause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting#orderby-clause) that :
 
@@ -42,7 +44,7 @@ Ordering types are the building blocks for typing an [orderBy clause](https://gi
 
 More details in the [sorting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting) section.
 
-## Filtering
+### Filtering
 
 Condition types are the main building blocks for typing a [where clause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Filtering#where-clause) that :
 

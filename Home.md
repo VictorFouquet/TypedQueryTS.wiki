@@ -10,6 +10,16 @@ The solution provides an agnostic and strongly typed tree structure for building
 
 It currently allows developer to type queries with `select`, `where` and `orderBy` clauses.
 
+## Query
+
+Query is the main type that should be used to build a strongly typed [query](https://github.com/VictorFouquet/TypedQueryTS/wiki/Query) tree that :
+- takes a generic argument to maintain structural, logical and semantical constraints inside the tree
+- supports select clauses to extract data
+- supports where clauses to filter data
+- supports orderBy clauses to sort data
+- supports any combination of select, where and orderBy clauses
+- supports empty object assignation
+
 ## Selecting
 
 Selection type is the building blocks for typing a [select clause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting#select-clause) that :

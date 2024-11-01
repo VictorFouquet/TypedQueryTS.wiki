@@ -5,6 +5,9 @@
 - [Filtering](https://github.com/VictorFouquet/TypedQueryTS/wiki#filtering)
 - [Building Blocks](https://github.com/VictorFouquet/TypedQueryTS/wiki#building-blocks)
 
+## Query
+### [Query](https://github.com/VictorFouquet/TypedQueryTS/wiki/Query)
+
 ## Query clauses
 
 ### [Selecting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting)

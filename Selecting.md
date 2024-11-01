@@ -1,3 +1,5 @@
+## Selection clause
+
 The following objects will be used to illustrate a selection :
 
 ```typescript
@@ -21,6 +23,27 @@ interface Todo {
     ratings: number[]
 }
 ```
+
+Select Clause nest a selection object under a `select` key.
+
+Examples:
+
+```typescript
+const selectClause: SelectClause<User> = {
+    select: {
+        fristname: true,  // Select primitive ✅
+        address: {
+            city: true    // Select primitive in nested object ✅
+        },
+        grades: true,     // Select array of primitives ✅
+        todos: {
+            title: true   // Select primitive in array of nested objects ✅
+        }
+    }
+}
+```
+
+## Selection
 
 Selection can be done on the entity's primitive fields :
 
@@ -57,6 +80,14 @@ const selection: Selection<User> = { // Flat array of nested object field select
         title: true,
     }
 }
+```
+
+Direct selection of nested objects is forbidden :
+
+```typescript
+const selection: Selection<User> = { // Direct selection of nested object ❌
+    address: true
+};
 ```
 
 If an entity contains fields associated to nested arrays values, those fields will not be selectable :

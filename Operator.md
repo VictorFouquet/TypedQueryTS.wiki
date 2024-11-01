@@ -9,13 +9,13 @@ Used as a key-type association constraint in [numerical operations](https://gith
 
 - `lt | lte`: Lower bound operators as `LowerOp`, can be used for `number` and `Date`
 - `gt | gte`: Upper bound operators as `UpperOp`, can be used for `number` and `Date`
-- `eq | gt | gte | lt | lte`: Numerical operators as `NumericalOperator`, can be used for `number` and `Date`
+- `EqualityOp | gt | gte | lt | lte`: Numerical operators as `NumericalOperator`, can be used for `number` and `Date`
 
 ## Literal Operators
 
 Used as a key-type association constraint in [literal operations](https://github.com/VictorFouquet/TypedQueryTS/wiki/Operations#literal-operations)
-
-- `eq | contains | startswith | endswith`: Literal operators as `LiteralOperator`, can be used for `string`
+- `like`: Like operator as `LikeOperator`, can be used for `string` dynamic pattern matching
+- `EqualityOp | LikeOperator | contains | startswith | endswith`: Literal operators as `LiteralOperator`, can be used for `string`
 
 ## Boolean Operators
 

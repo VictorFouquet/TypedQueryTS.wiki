@@ -1,4 +1,4 @@
-## Selection clause
+## Select clause
 
 The following objects will be used to illustrate a selection :
 

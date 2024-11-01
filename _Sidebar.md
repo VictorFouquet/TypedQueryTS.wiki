@@ -12,7 +12,7 @@
 - [Selection](https://github.com/VictorFouquet/TypedQueryTS/wiki/Selecting#selection)
 
 ### [Sorting](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting)
-- [OrderBy Clause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting#order-by-clause)
+- [OrderBy Clause](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting#orderby-clause)
 - [Ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting#ordering)
 - [Hierarchical Ordering](https://github.com/VictorFouquet/TypedQueryTS/wiki/Sorting#hierarchical-ordering)
 

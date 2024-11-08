@@ -31,13 +31,13 @@ Here is an example of a complex `WhereClause`, combining `ScalarCondition`, `Lis
 ```typescript
 const whereClause: WhereClause<User> = {
     where: {                                            // Select users where :
-        id: { gt: 0, lte: 100 },                        // id is in range ]0, 100]
-        firstname: 'John',                              // and first name is John
+        id: { gt: 0, lte: 100 },                        // id is in range ]0, 100] and
+        firstname: 'John',                              // first name is John and
         OR: [
-            { address: { zipcode: 12345 } },            // and address' zipcode is 123456
+            { address: { zipcode: 12345 } },            // address' zipcode is 123456
             { address: { city: { startswith: "New" }} } // or address' city starts with "New"
         ],
-        NOT: {                                          // and hasn't some todos with "work" in their title
+        NOT: {                                          // and hasn't any todo containing "work" in it title
             todos: { 
                 some: { title: { contains: "work" } }
             }

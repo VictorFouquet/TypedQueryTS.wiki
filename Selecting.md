@@ -103,9 +103,9 @@ Instead, the nested arrays should be implemented by nesting objects containing f
 
 ```typescript
 // Valid selection on nested array fields ✅
-const selection: Selection<User> = {
-    todos: {
-        ratings: true
+const selection: Selection<{ rows: { colums: number[] }[] }> = {
+    rows: {
+        columns: true
     }
 }
 ```

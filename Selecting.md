@@ -105,7 +105,7 @@ Instead, the nested arrays should be implemented by nesting objects containing f
 // Valid selection on nested array fields ✅
 const selection: Selection<User> = {
     todos: {
-        grades: true
+        ratings: true
     }
 }
 ```
